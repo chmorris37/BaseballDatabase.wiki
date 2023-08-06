@@ -1,8 +1,6 @@
-Using pseudocode or other descriptive methods, develop a plan of how you will build your database including but not limited to:
+I will build my database from the 20 CSVs (I don't use them all) given in my Kaggle webpage for baseball data.\
+Without manipulating the CSVs at all, I will import the interesting ones using MySQLWorkbench's "Table Data Import Wizard" function. \
 
-Creation of schema/tables
-Data input methods such as:
-Pre-import manipulation/transformation
-Import processes
-Post-import manipulation/transformation
-On your project site, create a page/section that documents the plan
+After the importing process, I will have to do a bunch of manipulations beyond just removing/renaming certain columns. Using the team statistics CSV, I will have to create a new table with IDs for every distinct team. Similarly I need to create a new fielding positions table,  player nationality (birth country) table, and awards table. Other tables will use the primary keys of these tables. To achieve these extra tables, I will  find all the unique discrete values in these topics.
+
+I also will remove all rows about award/HOF nominations for non-winners and anything manager related. This database will solely be about players and the winners.
