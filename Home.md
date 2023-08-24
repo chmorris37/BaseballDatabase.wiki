@@ -4,5 +4,6 @@ I created a database full of baseball statistics than span over 120 years. As a 
 
 
 # Data Source
+I created my database from the CSVs on this Kaggle site:
 https://www.kaggle.com/datasets/open-source-sports/baseball-databank
 
